@@ -36,3 +36,13 @@ Licensed under the Apache License. See [LICENSE](/LICENSE)
 Skills Network
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+
+## Project Name
+
+ci-cd-final-project
+
+## Description
+
+IBM Continuous Integration and Continuous Delivery
+(CI/CD) Final Project using Python, GitHub Actions,
+Tekton, and Red Hat OpenShift.
